@@ -28,12 +28,12 @@ X. Hou<sup>#</sup>, D. Wang<sup>#</sup>, F. Wang, C. Lu, **Z. Yang**<sup>*</sup>
 arXiv:2602.04259 (2026). 4 Feb. 2026.
 
 1. Advances on Topological Photonics in Non-Hermitian, Spatial-Temporal, Nonlinear, and Quantum Regimes. <br>
-Fangyu Wang, Xiangrui Hou, Yeyang Sun, Yiqi Zhang<sup>†</sup>, Dawei Wang<sup>†</sup> and **Zhaoju Yang**<sup>†</sup>. <br>
-[Laser & Photonics Reviews 0:e71929 (2026)](https://doi.org/10.1002/lpor.71929). Invited Review. 21 Sep. 2026.
+F. Wang, X. Hou, Y. Sun, Y. Zhang<sup>†</sup>, D. Wang<sup>†</sup> and **Z. Yang**<sup>†</sup>. <br>
+[Laser & Photonics Reviews 20 (24):e71929 (2026)](https://doi.org/10.1002/lpor.71929). Invited Review. 21 Sep. 2026.
 
 1. Frustrated Non-Hermitian Skin Effect in a Floquet Photonic System. <br>
-Fangyu Wang<sup>#</sup>, Tuo Wan<sup>#</sup>, Zhaoxin Wu, Xiangrui Hou, Courtney Fleming, **Zhaoju Yang**<sup>†</sup>, Li Ge<sup>*</sup>. <br>
-[Laser & Photonics Reviews 0:e71723 (2026)](https://doi.org/10.1002/lpor.71723). 15 Aug. 2026.
+F. Wang<sup>#</sup>, T. Wan<sup>#</sup>, Z. Wu, X. Hou, C. Fleming, **Z. Yang**<sup>†</sup>, L. Ge<sup>*</sup>. <br>
+[Laser & Photonics Reviews 20 (24):e71723 (2026)](https://doi.org/10.1002/lpor.71723). 15 Aug. 2026.
 
 1. Synergistically Enhanced Seebeck Coefficient and Electrical Conductivity Enable High Power Factor in PbTe/Ge Heterostructures for Broadband Photothermoelectric Detection. <br>
 H. Zhu, ... Z. Yang, H. Wu a, S. Zhao. <br>
