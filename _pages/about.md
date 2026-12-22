@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 Zhaoju Yang <br>
-Tenure-track professor of [School of Physics](https://physics.zju.edu.cn/), [Zhejiang University](https://www.zju.edu.cn/) at Hangzhou, China.
+Professor (tenured) of [School of Physics](https://physics.zju.edu.cn/), [Zhejiang University](https://www.zju.edu.cn/) at Hangzhou, China.
 
 **Experience**  
 2020.09- : Zhejiang University, School of Physics. <br>
